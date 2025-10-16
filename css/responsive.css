@@ -1,0 +1,119 @@
+/* X-Small devices (portrait phones, less than 576px)
+No media query for `xs` since this is the default in Bootstrap */
+@media (min-width: 100px) and (max-width: 320px) {
+  .navbar-brand img {
+    width: 200px;
+  }
+  .bannerSlider .carousel-indicators {
+    display: none;
+  }
+  .aboutsec {
+    padding: 20px 0;
+  }
+  .aboutsecDetailse p {
+    font-size: 20px;
+    margin-bottom: 10px;
+    line-height: 30px;
+  }
+  .aboutsecDetailse a {
+    padding: 5px 20px;
+    font-size: 18px;
+  }
+
+  .sliderItemImg img {
+    height: 300px;
+  }
+
+  .sliderItemCont {
+    bottom: 20%;
+    left: 10%;
+  }
+
+  .sliderItemCont h3 {
+    font-size: 40px;
+    line-height: 40px;
+    margin-bottom: 15px;
+  }
+  .sliderItemCont a {
+    display: inline-block;
+    padding: 5px 25px;
+  }
+
+  .categorySlider .owl-nav .owl-next {
+    right: 20px;
+    bottom: 20px;
+  }
+  .categorySlider .owl-nav .owl-next i {
+    font-size: 30px;
+  }
+  .footermenu ul {
+    flex-direction: column;
+  }
+  .copyRight p {
+    text-align: center;
+  }
+  .privecy a {
+    display: flex;
+    justify-content: center;
+  }
+  .snippImage img {
+    max-height: 30px;
+  }
+
+  .snippcont {
+    margin-top: 10px;
+    font-size: 30px;
+  }
+  .vdoSlider .owl-dots,
+  .sniippetSlider .owl-dots {
+    left: 25%;
+    bottom: -50px;
+    display: flex;
+    justify-content: center;
+  }
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 320px) and (max-width: 576px) {
+  .bannerSlider .carousel-indicators {
+    display: none;
+  }
+  .footermenu ul {
+    flex-direction: column;
+  }
+  .copyRight p {
+    text-align: center;
+  }
+  .privecy a {
+    display: flex;
+    justify-content: center;
+  }
+  .aboutsec {
+    padding: 20px 0;
+  }
+
+  .aboutsecDetailse p {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  .aboutsecDetailse a {
+    padding: 5px 20px;
+    font-size: 18px;
+  }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 576px) and (max-width: 768px) {
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 768px) and (max-width: 992px) {
+}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 992px) and (max-width: 1200px) {
+}
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1200px) and (max-width: 1400px) {
+}
