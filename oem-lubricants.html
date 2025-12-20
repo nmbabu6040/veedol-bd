@@ -74,88 +74,86 @@
         </div>
       </div>
       <!-- Header top end  -->
-
-      <!-- navbar start  -->
-      <nav class="navbar navbar-expand-lg">
-        <div class="container">
-          <a class="navbar-brand" href="index.html">
-            <img src="images/veedol.png" alt="logo" width="160" />
-          </a>
-          <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#navbarSupportedContent"
-            aria-controls="navbarSupportedContent"
-            aria-expanded="false"
-            aria-label="Toggle navigation"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div
-            class="collapse navbar-collapse menubar"
-            id="navbarSupportedContent"
-          >
-            <ul class="navbar-nav ms-auto">
-              <li class="nav-item">
-                <a class="nav-link active" href="index.html">Home</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="about-us.html">About us</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="brand-heritage.html"
-                  >Brand Heritage</a
-                >
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="global-presence.html"
-                  >Global Presence</a
-                >
-              </li>
-              <li class="nav-item dropdown">
-                <a
-                  class="nav-link dropdown-toggle"
-                  href="#"
-                  role="button"
-                  data-bs-toggle="dropdown"
-                  aria-expanded="false"
-                >
-                  Products
-                </a>
-                <ul class="dropdown-menu">
-                  <li>
-                    <a class="dropdown-item" href="industrial-lubricants.html"
-                      >Industrial Lunbricants</a
-                    >
-                  </li>
-                  <li>
-                    <a class="dropdown-item" href="automotive-lubricants.html"
-                      >Automotive Lubricants</a
-                    >
-                  </li>
-                  <li>
-                    <a class="dropdown-item" href="specialities-lubricants.html"
-                      >Specialities Lubricants</a
-                    >
-                  </li>
-                  <li>
-                    <a class="dropdown-item" href="oem-lubricants.html"
-                      >OEM Oils</a
-                    >
-                  </li>
-                </ul>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="contact-us.html">Contact us</a>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </nav>
-      <!-- navbar end  -->
     </header>
     <!-- Header part end  -->
+
+    <!-- navbar start  -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">
+          <img src="images/veedol.png" alt="logo" width="160" />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse menubar"
+          id="navbarSupportedContent"
+        >
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about-us.html">About us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="brand-heritage.html">Brand Heritage</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="global-presence.html"
+                >Global Presence</a
+              >
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link active dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Products
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="industrial-lubricants.html"
+                    >Industrial Lunbricants</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="automotive-lubricants.html"
+                    >Automotive Lubricants</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="specialities-lubricants.html"
+                    >Specialities Lubricants</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="oem-lubricants.html"
+                    >OEM Oils</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact-us.html">Contact us</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- navbar end  -->
     <!-- Main part start  -->
     <main>
       <!-- product banner part start  -->
@@ -3441,16 +3439,16 @@
     <!-- Footer end  -->
 
     <script>
-      const searchBox = document.getElementById("searchBox");
-      const searchBtn = document.getElementById("searchBtn");
+      const searchBox = document.getElementById('searchBox');
+      const searchBtn = document.getElementById('searchBtn');
 
-      searchBtn.addEventListener("click", () => {
-        searchBox.classList.toggle("active");
-        const input = searchBox.querySelector("input");
-        if (searchBox.classList.contains("active")) {
+      searchBtn.addEventListener('click', () => {
+        searchBox.classList.toggle('active');
+        const input = searchBox.querySelector('input');
+        if (searchBox.classList.contains('active')) {
           input.focus();
         } else {
-          input.value = "";
+          input.value = '';
         }
       });
     </script>

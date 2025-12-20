@@ -1,8 +1,38 @@
 /* X-Small devices (portrait phones, less than 576px)
 No media query for `xs` since this is the default in Bootstrap */
 @media (min-width: 100px) and (max-width: 320px) {
+  .headerTop {
+    padding: 5px 0px;
+  }
+  .headerTopIcon ul {
+    gap: 3px !important;
+  }
+  .search-box {
+    width: 30px;
+    height: 30px;
+  }
+  .search-box span.search-btn i {
+    line-height: 30px;
+  }
+
+  .search-btn {
+    font-size: 16px;
+    right: 4px;
+  }
+  .headerTopIcon ul li a {
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+    margin: 0px;
+  }
+  .headerTopIcon ul li a i {
+    line-height: 30px;
+  }
+  .navbar-brand {
+    padding: 0;
+  }
   .navbar-brand img {
-    width: 200px;
+    width: 120px;
   }
   .bannerSlider .carousel-indicators {
     display: none;
@@ -71,10 +101,50 @@ No media query for `xs` since this is the default in Bootstrap */
     display: flex;
     justify-content: center;
   }
+
+  .fixedMenu {
+    display: none;
+  }
 }
 
 /* Small devices (landscape phones, 576px and up) */
 @media (min-width: 320px) and (max-width: 576px) {
+  .fixedMenu {
+    display: none;
+  }
+  .headerTop {
+    padding: 5px 0px;
+  }
+  .headerTopIcon ul {
+    gap: 3px !important;
+  }
+  .search-box {
+    width: 30px;
+    height: 30px;
+  }
+  .search-box span.search-btn i {
+    line-height: 30px;
+  }
+
+  .search-btn {
+    font-size: 16px;
+    right: 4px;
+  }
+  .headerTopIcon ul li a {
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+    margin: 0px;
+  }
+  .headerTopIcon ul li a i {
+    line-height: 30px;
+  }
+  .navbar-brand {
+    padding: 0;
+  }
+  .navbar-brand img {
+    width: 120px;
+  }
   .bannerSlider .carousel-indicators {
     display: none;
   }
@@ -104,6 +174,67 @@ No media query for `xs` since this is the default in Bootstrap */
 
 /* Medium devices (tablets, 768px and up) */
 @media (min-width: 576px) and (max-width: 768px) {
+  .fixedMenu {
+    display: none;
+  }
+  .headerTop {
+    padding: 5px 0px;
+  }
+  .headerTopIcon ul {
+    gap: 3px !important;
+  }
+  .search-box {
+    width: 30px;
+    height: 30px;
+  }
+  .search-box span.search-btn i {
+    line-height: 30px;
+  }
+
+  .search-btn {
+    font-size: 16px;
+    right: 4px;
+  }
+  .headerTopIcon ul li a {
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+    margin: 0px;
+  }
+  .headerTopIcon ul li a i {
+    line-height: 30px;
+  }
+  .navbar-brand {
+    padding: 0;
+  }
+  .navbar-brand img {
+    width: 120px;
+  }
+  .bannerSlider .carousel-indicators {
+    display: none;
+  }
+  .footermenu ul {
+    flex-direction: column;
+  }
+  .copyRight p {
+    text-align: center;
+  }
+  .privecy a {
+    display: flex;
+    justify-content: center;
+  }
+  .aboutsec {
+    padding: 20px 0;
+  }
+
+  .aboutsecDetailse p {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  .aboutsecDetailse a {
+    padding: 5px 20px;
+    font-size: 18px;
+  }
 }
 
 /* Large devices (desktops, 992px and up) */

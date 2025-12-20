@@ -54,44 +54,48 @@ button {
 }
 body {
   overflow-x: hidden;
-  scroll-behavior: smooth;
-  font-family: "Myriad Pro", "sans-serif";
+  width: 100%;
+  font-family: 'Myriad Pro', 'sans-serif';
 }
-
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  width: 100%;
+}
 /* Font link start  */
 
 @font-face {
-  font-family: "Myriad Pro";
-  src: url("../fonts/MyriadPro-Bold.woff2") format("woff2"),
-    url("../fonts/MyriadPro-Bold.woff") format("woff"),
-    url("../fonts/MyriadPro-Bold.ttf") format("truetype");
+  font-family: 'Myriad Pro';
+  src: url('../fonts/MyriadPro-Bold.woff2') format('woff2'),
+    url('../fonts/MyriadPro-Bold.woff') format('woff'),
+    url('../fonts/MyriadPro-Bold.ttf') format('truetype');
 }
 
 @font-face {
-  font-family: "Myriad Pro";
-  src: url("../fonts/MyriadPro-BoldCond.woff2") format("woff2"),
-    url("../fonts/MyriadPro-BoldCond.woff2") format("woff"),
-    url("../fonts/MyriadPro-BoldCond.ttf") format("truetype");
+  font-family: 'Myriad Pro';
+  src: url('../fonts/MyriadPro-BoldCond.woff2') format('woff2'),
+    url('../fonts/MyriadPro-BoldCond.woff2') format('woff'),
+    url('../fonts/MyriadPro-BoldCond.ttf') format('truetype');
 }
 @font-face {
-  font-family: "Myriad Pro";
-  src: url("../fonts/MyriadPro-Light.woff2") format("woff2"),
-    url("../fonts/MyriadPro-Light.woff") format("woff"),
-    url("../fonts/MyriadPro-Light.ttf") format("truetype");
-}
-
-@font-face {
-  font-family: "Myriad Pro";
-  src: url("../fonts/MyriadPro-Semibold.woff2") format("woff2"),
-    url("../fonts/MyriadPro-Semibold.woff") format("woff"),
-    url("../fonts/MyriadPro-Semibold.ttf") format("truetype");
+  font-family: 'Myriad Pro';
+  src: url('../fonts/MyriadPro-Light.woff2') format('woff2'),
+    url('../fonts/MyriadPro-Light.woff') format('woff'),
+    url('../fonts/MyriadPro-Light.ttf') format('truetype');
 }
 
 @font-face {
-  font-family: "Myriad Pro";
-  src: url("../fonts/MyriadPro-Regular.woff2") format("woff2"),
-    url("../fonts/MyriadPro-Regular.woff") format("woff"),
-    url("../fonts/MyriadPro-Regular.ttf") format("truetype");
+  font-family: 'Myriad Pro';
+  src: url('../fonts/MyriadPro-Semibold.woff2') format('woff2'),
+    url('../fonts/MyriadPro-Semibold.woff') format('woff'),
+    url('../fonts/MyriadPro-Semibold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Myriad Pro';
+  src: url('../fonts/MyriadPro-Regular.woff2') format('woff2'),
+    url('../fonts/MyriadPro-Regular.woff') format('woff'),
+    url('../fonts/MyriadPro-Regular.ttf') format('truetype');
 }
 /* Header top part css start  */
 .headerTop {
@@ -178,7 +182,7 @@ body {
   position: absolute;
   bottom: 0;
   left: 0;
-  content: "";
+  content: '';
   width: 0;
   height: 2px;
   background: #ec1c24;
@@ -310,7 +314,7 @@ body {
   position: absolute;
   top: 0;
   left: 0;
-  content: "";
+  content: '';
   width: 100%;
   opacity: 0;
   height: 100%;
@@ -467,7 +471,7 @@ body {
   position: absolute;
   top: 0;
   left: 0;
-  content: "";
+  content: '';
   width: 100%;
   height: 100%;
   background: rgba(0, 0, 0, 0.5);
@@ -673,7 +677,7 @@ footer {
   float: left;
   padding-right: var(--bs-breadcrumb-item-padding-x);
   color: var(--bs-breadcrumb-divider-color);
-  content: var(--bs-breadcrumb-divider, ">");
+  content: var(--bs-breadcrumb-divider, '>');
 }
 .aboutBradecom .breadcrumb-item a {
   color: #000;
@@ -700,7 +704,7 @@ footer {
   position: absolute;
   left: 0;
   bottom: -20px;
-  content: "";
+  content: '';
   width: 80px;
   height: 3px;
   background: #ed1c24;
@@ -887,7 +891,7 @@ footer {
 
 .milestoneItem h2 {
   color: #3e3e3e;
-  font-family: "MyriadPro-Bold";
+  font-family: 'MyriadPro-Bold';
   font-size: 2rem;
   line-height: 2rem;
   margin: 0;
@@ -895,7 +899,7 @@ footer {
 }
 
 .milestoneItem::before {
-  content: "";
+  content: '';
   background-color: #a7a7a7;
   border-radius: 50%;
   width: 20px;
@@ -916,7 +920,7 @@ footer {
 }
 
 .milestoneInner::after {
-  content: "";
+  content: '';
   border: 16px solid transparent;
   border-right: 30px solid #ededed;
   position: absolute;
@@ -1087,7 +1091,7 @@ footer {
   appearance: none; /* Chrome, Safari, Edge */
   -moz-appearance: none; /* Firefox */
   -webkit-appearance: none; /* Safari */
-  background: #fff url("../images/icon-arrow-2.png") no-repeat right 10px center;
+  background: #fff url('../images/icon-arrow-2.png') no-repeat right 10px center;
   background-size: 16px;
   padding-right: 30px; /* যাতে লেখা আইকনের সাথে না লাগে */
   border: 1px solid #ccc;
@@ -1135,7 +1139,7 @@ footer {
   color: #ed1c24;
 }
 .companyAddress h4::after {
-  content: "";
+  content: '';
   position: absolute;
   left: 0;
   bottom: -20px;
@@ -1331,7 +1335,7 @@ footer {
 }
 .academyContent p::before {
   position: absolute;
-  content: "";
+  content: '';
   left: -10px;
   top: 10px;
   width: 10px;
